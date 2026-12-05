@@ -1,6 +1,6 @@
  - print the numbers from 1 to 100.
  - Print all even numbers from 1 to 100.
- - 
+ - Print all odd numbers divisible by 3 from 1 to 100.
  - 
  - 
  - 
