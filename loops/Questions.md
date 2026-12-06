@@ -1,12 +1,16 @@
  - print the numbers from 1 to 100.
  - Print all even numbers from 1 to 100.
  - Print all odd numbers divisible by 3 from 1 to 100.
- - 
- - 
- - 
- - 
- - 
- - 
+ - Print table of 19
+ - Print table of n
+ - Print numbers from n to 1.
+ - Display the AP 2,5,8,11..... Upto n numbers.
+ - Display the gp 1,2,4,8,16... Upto n terms.
+ - Print series 99,95,91,87.... Upto n Terms.
+ - Print alphabet and their corresponding ASCII value.
+ - Take n as input and print the series: 1,n,2,n-1,3,n-2,4,n-3.....
+ - Wap to check ia given no is prime or not.
+ - Print all the factors of a given number.
  - 
  - 
  - 
