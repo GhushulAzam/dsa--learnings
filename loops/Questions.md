@@ -11,7 +11,8 @@
  - Take n as input and print the series: 1,n,2,n-1,3,n-2,4,n-3.....
  - Wap to check ia given no is prime or not.
  - Print all the factors of a given number.
- - 
- - 
- - 
- - 
+ - Counts the digits of a number.
+ - Print sum of digits of a number.
+ - Write a program to print the reverse of a number.
+ - Find the factorial of a number.
+ - find a raised to the power of b.
