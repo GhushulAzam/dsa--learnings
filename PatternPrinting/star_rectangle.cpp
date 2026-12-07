@@ -12,3 +12,10 @@ int main(){
         }
     cout<<endl;}
 }
+        // Enter the rows:5
+        // Enter the columns:4
+        //  * * * *
+        //  * * * *
+        //  * * * *
+        //  * * * *
+        //  * * * *

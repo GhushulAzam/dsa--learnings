@@ -1,0 +1,8 @@
+ - Print a rectangle with stars, taking the length and bredth as input.
+ - print a square with stars, taking the side as input.
+ - print a square with numbers, taking the side as input.
+ - print a square with alphabets, taking the side as input.
+ - print a square with numbers, taking the side as input(1111,2222).
+ - BC62D2
+ - 
+ - 

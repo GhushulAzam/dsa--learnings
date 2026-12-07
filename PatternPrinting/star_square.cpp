@@ -11,3 +11,8 @@ int main(){
         cout<<endl;
     }
 }
+        // Enter the rows:4
+        // * * * * 
+        // * * * * 
+        // * * * * 
+        // * * * * 
