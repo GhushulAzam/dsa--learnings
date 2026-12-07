@@ -3,6 +3,6 @@
  - print a square with numbers, taking the side as input.
  - print a square with alphabets, taking the side as input.
  - print a square with numbers, taking the side as input(1111,2222).
- - BC62D2
- - 
+ - Print a square with alternative small capital alphabets.
+ - print a right traingle with stars.
  - 
