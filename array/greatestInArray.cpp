@@ -5,7 +5,7 @@ int main(){
     int len = sizeof(marks)/4;
     int n = marks[0];
     for(int i =1 ; i<=len-1; i++){
-        if(n <= marks[i]) n=marks[i];    
+        if(n <= marks[i]) n=marks[i];  
     }
     cout<<"The biggest number in array is:"<<n;
 }
